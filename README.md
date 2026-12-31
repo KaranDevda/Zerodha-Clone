@@ -1,8 +1,32 @@
+<p align="center">
+  <img src="docs/media/banner.webp" width="100%" alt="Zerodha Clone banner: a trading dashboard, end to end">
+</p>
+
 # Zerodha Clone
+
+<p>
+  <img src="https://img.shields.io/badge/React-18_and_19-2f7fd1?style=flat-square&logo=react&logoColor=white" alt="React 18 and 19">
+  <img src="https://img.shields.io/badge/Express-5-334155?style=flat-square&logo=express&logoColor=white" alt="Express 5">
+  <img src="https://img.shields.io/badge/MongoDB-Mongoose_9-3f8f4a?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB Mongoose 9">
+  <img src="https://img.shields.io/badge/Project-educational-c2512a?style=flat-square" alt="Project educational">
+</p>
 
 A full-stack clone of the Zerodha stock-broking website and its Kite-style trading dashboard, built as a learning project with React, Node.js/Express and MongoDB. It is made of three apps: a landing site with sign-up and login, a trading dashboard, and a REST API. Orders are simulated in MongoDB; there is no live market data and no broker connection.
 
 > Educational project. Not affiliated with or endorsed by Zerodha.
+
+## See it
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/media/landing.webp" width="100%" alt="Landing page of the clone"><br><b>Landing site</b><br>Home, products, pricing and support pages.</td>
+    <td width="50%"><img src="docs/media/signup.webp" width="100%" alt="Sign-up form"><br><b>Sign-up</b><br>Passwords are hashed with bcrypt.</td>
+  </tr>
+</table>
+
+<img src="docs/media/holdings.webp" width="100%" alt="Holdings page with four simulated holdings">
+
+**Holdings**, filled by simulated Buy orders through the API.
 
 ## Architecture
 
