@@ -843,3 +843,51 @@ hr {
 }
 
 
+
+
+/* Buy and Sell order windows stay on screen above the page */
+#buy-window,
+#sell-window {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 100;
+  width: 420px;
+  max-width: calc(100vw - 48px);
+  box-sizing: border-box;
+  padding: 20px;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+}
+
+#buy-window .inputs,
+#sell-window .inputs {
+  display: flex;
+  gap: 12px;
+}
+
+#buy-window fieldset,
+#sell-window fieldset {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #ddd;
+}
+
+#buy-window input,
+#sell-window input {
+  width: 100%;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+#buy-window .buttons,
+#sell-window .buttons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  font-size: 0.8rem;
+}
