@@ -177,7 +177,6 @@ The database starts empty and there is no seed script: Holdings and Orders fill 
 ## Not built yet
 
 - Watchlist prices are static sample data, not live quotes, and the search box does not filter yet.
-- The watchlist's Sell button is not connected. `SellActionWindow` and the API's SELL logic exist, but nothing opens the Sell window.
 - Login does not create a session or token, so the dashboard does not know who is logged in and every user sees the same holdings and orders. `express-session` and `passport` are installed but not used.
 - The dashboard reads positions and the watchlist from `data.js` instead of the `/allPositions` and `/allWatchlist` endpoints.
 - The Apps page is a placeholder.
